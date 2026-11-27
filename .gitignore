@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Output & temp directories
+output_clips/
+temp/
+temp_subs/
+build/
+build_installer/
+build_setup/
+*.spec
+
+# Large binaries (Hosted in GitHub Releases)
+bin/*.exe
+SmartClip_Studio_Setup.exe
+*.zip
+payload.zip
+.deps_installed
+
+# Local envs
+.env
+venv/
+.venv/
+env/
